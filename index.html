@@ -1,0 +1,1138 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" >
+    <link rel="stylesheet" href="./bootstrap/bootstrap-icons.css">
+    <link rel="stylesheet" href="./bootstrap/bootstrap.css">
+    <link rel="stylesheet" href="./fonts/fonts.css">
+    <link rel="stylesheet" href="./css/styles.css">
+    <title>Bootstrap</title>
+  </head>
+  <body>
+    <header class="header">
+      <nav class="navbar bg-navbar">
+        <div class="container d-flex justify-content-between">
+          <a
+            class="navbar-brand d-flex justify-content-center align-items-center gap-3"
+            href="#"
+          >
+            <img
+              src="./images/rocketImg.png"
+              alt="Rocket Image"
+              class="header-logo-img"
+            />
+            <span class="header-logo-text main-ff fs-1 text-dark-emphasis"
+              >BOOSTFOLIA</span
+            >
+          </a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="offcanvas"
+            data-bs-target="#offcanvasNavbar"
+            aria-controls="offcanvasNavbar"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div
+            class="offcanvas offcanvas-end"
+            tabindex="-1"
+            id="offcanvasNavbar"
+            aria-labelledby="offcanvasNavbarLabel"
+          >
+            <div class="offcanvas-header">
+              <h5 class="offcanvas-title" id="offcanvasNavbarLabel">
+                BOOSTFOLIA
+              </h5>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="offcanvas"
+                aria-label="Close"
+              ></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="navbar-nav justify-content-end flex-grow-1 pe-3">
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#"> Home </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">
+                    About Us
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">
+                    Our Works
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">
+                    Who We Are
+                  </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#"> Blog </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#"> Plans </a>
+                </li>
+                <li class="nav-item">
+                  <a class="nav-link" aria-current="page" href="#">
+                    Contact Us
+                  </a>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main class="main">
+      <section
+        class="hero-section position-relative bg-hero vh-100 d-flex justify-content-center align-items-center gap-3"
+      >
+        <div class="container">
+          <div id="carouselExample" class="carousel slide">
+            <div class="carousel-inner d-flex align-items-center">
+              <div class="carousel-item active">
+                <div
+                  class="carousel-item-wrapper d-flex justify-content-center align-items-center flex-column text-center"
+                >
+                  <h2
+                    class="carousel-title main-ff fs-0 text-light-emphasis letter-spacing-1"
+                  >
+                    WE THINK CREATIVE BE CREATIVE
+                  </h2>
+                  <p
+                    class="carousel-description description-ff fs-7 text-light-emphasis"
+                  >
+                    LIKE TO DO CREATIVE WORKS
+                  </p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div
+                  class="carousel-item-wrapper d-flex align-items-center flex-column"
+                >
+                  <h2
+                    class="carousel-title main-ff fs-0 text-light-emphasis letter-spacing-1"
+                  >
+                    WE THINK CREATIVE BE CREATIVE 2
+                  </h2>
+                  <p
+                    class="carousel-description description-ff fs-7 text-light-emphasis"
+                  >
+                    LIKE TO DO CREATIVE WORKS 2
+                  </p>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div
+                  class="carousel-item-wrapper d-flex align-items-center flex-column"
+                >
+                  <h2
+                    class="carousel-title main-ff fs-0 text-light-emphasis letter-spacing-1"
+                  >
+                    WE THINK CREATIVE BE CREATIVE 3
+                  </h2>
+                  <p
+                    class="carousel-description description-ff fs-7 text-light-emphasis"
+                  >
+                    LIKE TO DO CREATIVE WORKS 3
+                  </p>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#carouselExample"
+              data-bs-slide="prev"
+            >
+              <span
+                class="carousel-control-prev-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#carouselExample"
+              data-bs-slide="next"
+            >
+              <span
+                class="carousel-control-next-icon"
+                aria-hidden="true"
+              ></span>
+              <span class="visually-hidden">Next</span>
+            </button>
+          </div>
+          <div
+            class="hero-scroll-wrapper position-absolute bottom-0 start-50 translate-middle"
+          >
+            <a
+              href="#"
+              class="hero-scroll-btn d-flex flex-column gap-2 justify-content-end align-items-center text-decoration-0 text-light-emphasis fw-bold description-ff text-decoration-none"
+            >
+              <img
+                src="./images/mouse.png"
+                alt="Mouse Icon"
+                class="hero-scroll-mouse-icon"
+              />
+              <span class="hero-scroll-text"> SCROLL DOWN </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-us-section pt-5">
+        <div class="container about-us-container pb-5">
+          <div
+            class="about-us-title-texts d-flex justify-content-center align-items-center flex-column"
+          >
+            <h2
+              class="section-title about-us-section-title main-ff aboutUs-fs position-relative d-flex justify-content-center align-items-center flex-column letter-spacing-0"
+            >
+              About us
+            </h2>
+            <p class="abous-us-description w-50 text-center fs-6">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam.
+            </p>
+          </div>
+          <div
+            class="cards-container d-flex justify-content-center align-items-center gap-5 mt-5"
+          >
+            <div
+              class="card d-flex justify-content-center align-items-center flex-column border-0 bg-body-secondary"
+              style="height: 215px; width: 380px; border-radius: 0"
+            >
+              <div class="card-tab-pane-img-wrapper d-flex justify-content-center align-items-center  w-75 h-100mt-4 mb-3">
+                <img
+                  src="./images/roller.png"
+                  alt="Roller Icon"
+                  class="card-icon"
+                />
+              </div>
+              <h3 class="card-title">Creative Design</h3>
+              <p class="card-description text-center" style="width: 200px">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                ...
+              </p>
+            </div>
+            <div
+              class="card d-flex justify-content-center align-items-center flex-column border-0 bg-body-secondary"
+              style="height: 215px; width: 380px; border-radius: 0"
+            >
+              <div class="card-tab-pane-img-wrapper d-flex justify-content-center align-items-center  w-75 h-100mt-4 mb-3">
+                <img
+                  src="./images/suitcase.png"
+                  alt="Suitcase Icon"
+                  class="card-icon"
+                />
+              </div>
+              <h3 class="card-title">Uniqu Portfolio</h3>
+              <p class="card-description text-center" style="width: 200px">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                ...
+              </p>
+            </div>
+            <div
+              class="card d-flex justify-content-center align-items-center flex-column border-0 bg-body-secondary"
+              style="height: 215px; width: 380px; border-radius: 0"
+            >
+              <div class="card-tab-pane-img-wrapper d-flex justify-content-center align-items-center  w-75 h-100mt-4 mb-3">
+                <img
+                  src="./images/infinity.png"
+                  alt="Infinity Icon"
+                  class="card-icon"
+                />
+              </div>
+              <h3 class="card-title">Infinitive Updates</h3>
+              <p class="card-description text-center" style="width: 200px">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+                ...
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="video-section pt-5 d-flex text-light">
+        <div
+          class="video-content w-50 bg-dark d-flex justify-content-center align-items-center flex-column"
+        >
+          <h2 class="video-content-title mb-3 description-ff">
+            WATCH BEHIND THE SCENE
+          </h2>
+          <p
+            class="video-content-description w-50 text-center text-secondary mb-4 description-ff"
+          >
+            Lorem ipsum dolo the lorem r sit amet, consectetur adipisicing elit,
+            sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+            Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris
+            nisi ut aliquip ex ea commodo consequat. Duis aute irure
+          </p>
+          <button
+            class="video-content-btn pt-2 pb-2 ps-4 pe-4 border-0 bg-danger text-light description-ff"
+          >
+            Play Now
+          </button>
+        </div>
+        <div class="video w-50 position-relative">
+          <video
+            class="h-100 w-100 object-fit-cover position-relative"
+            src="./videos/video.mp4"
+            muted
+            loop
+            poster="./images/vide-preview.png"
+          ></video>
+          <img
+            src="./images/play-btn-icon.png"
+            alt="play button"
+            class="play-btn position-absolute top-50 start-50 translate-middle cur"
+          />
+        </div>
+      </section>
+
+      <section class="ourWorks-section pb-4">
+        <div class="container">
+          <div class="our-works-texts d-flex justify-content-center align-items-center flex-column">
+            <h2 class="section-title our-works-title main-ff aboutUs-fs position-relative d-flex justify-content-center align-items-center flex-column pt-5">
+              Our Works
+            </h2>
+            <p class="our-works-description description-ff text-center pt-4">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+              eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut
+              enim ad minim veniam.
+            </p>
+          </div>
+          <ul class="nav nav-pills mb-3 d-flex justify-content-center align-items-center pb-3" id="pills-tab" role="tablist">
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark pe-4 active" id="pills-home-tab" data-bs-toggle="pill" data-bs-target="#pills-home" type="button" role="tab" aria-controls="pills-home" aria-selected="true">ALL PROJECTS</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark pe-3" id="pills-photo-tab" data-bs-toggle="pill" data-bs-target="#pills-photo" type="button" role="tab" aria-controls="pills-photo" aria-selected="true">PHOTOGRAPHY</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark pe-3" id="pills-webDesign-tab" data-bs-toggle="pill" data-bs-target="#pills-webDesign" type="button" role="tab" aria-controls="pills-webDesign" aria-selected="true">WEB DESIGN</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark pe-3" id="pills-branding-tab" data-bs-toggle="pill" data-bs-target="#pills-branding" type="button" role="tab" aria-controls="pills-branding" aria-selected="true">BRANDING</button>
+            </li>
+            <li class="nav-item" role="presentation">
+              <button class="nav-link text-dark pe-3" id="pills-mobileApp-tab" data-bs-toggle="pill" data-bs-target="#pills-mobileApp" type="button" role="tab" aria-controls="pills-mobileApp" aria-selected="true">MOBILE APP</button>
+            </li>           
+          </ul>
+          <div class="tab-content" id="pills-tabContent">
+            <div class="tab-pane active show" id="pills-home" role="tabpanel" aria-labelledby="pills-home-tab" tabindex="0">
+              <div class="tab-pane-inner">
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(1).jpg" alt="Photo 1" class="tab-pane-img">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(2).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(3).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(4).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(5).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(6).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane" id="pills-photo" role="tabpanel" aria-labelledby="pills-photo-tab" tabindex="0">
+              <div class="tab-pane-inner">
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(4).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(5).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(6).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane" id="pills-webDesign" role="tabpanel" aria-labelledby="pills-webDesign-tab" tabindex="0">
+              <div class="tab-pane-inner">
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(1).jpg" alt="Photo 1" class="tab-pane-img">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(2).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(3).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane" id="pills-branding" role="tabpanel" aria-labelledby="pills-branding-tab" tabindex="0">
+              <div class="tab-pane-inner">
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(2).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(4).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(6).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+              </div>
+            </div>
+            <div class="tab-pane" id="pills-mobileApp" role="tabpanel" aria-labelledby="pills-mobileApp-tab" tabindex="0">
+              <div class="tab-pane-inner">
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(1).jpg" alt="Photo 1" class="tab-pane-img">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(3).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+                <div class="tab-pane-img-wrapper">
+                  <img src="./images/photo(5).jpg" alt="Photo 1" class="tab-pane-img w-100 h-100">
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        </section>  
+        <section class="carousel-links" id="carousel-links">
+          <div class="container text-center my-3">
+            <div class="row mx-auto my-auto justify-content-center">
+              <div id="recipeCarousel" class="carousel slide" data-bs-ride="carousel">
+                <div class="carousel-inner" role="listbox">
+                  <div class="carousel-item active">
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="./images/buzz-img.png" alt="Buzz Image">
+                        <h3>themeforest</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="./images/paw-img.png" alt="Buzz Image">
+                        <h3>graphicriver</h3>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div class="col-md-3">
+                      <div class="card">
+                        <img src="./images/fish.png" alt="Buzz Image">
+                        <h3>videohive</h3>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <a class="carousel-control-prev bg-transparent w-aut" href="#recipeCarousel" role="button" data-bs-slide="prev">
+                  <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </a>
+                <a class="carousel-control-next bg-transparent w-aut" href="#recipeCarousel" role="button" data-bs-slide="next">
+                  <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </a>
+              </div>
+            </div>		
+          </div>
+        </section>
+
+
+        <section class="information-section p-5" id="information-section">
+          <div class="container">
+            <div class="section-header information-section mb-5 d-flex flex-column justify-content-center align-items-center">
+              <div class="section-title-information-section bigNoodle-ff position-relative d-in">
+                <h2 style="font-size: 48px;">Who we are</h2>
+              </div>
+              <div class="section-description information-section robotoThin-ff w-50 text-center" style="font-size: 14.01px;">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+              </div>
+            </div>
+            <div id="carouselExampleIndicators" class="carousel slide">
+              <div class="carousel-inner">
+                <div class="carousel-item active">
+                  <div class="carousel-wrapper-skills w-100 d-flex justify-content-center gap-3">
+                    <div class="col-4 position-relative d-flex justify-content-start align-items-center flex-column align-items-center">
+                      <div class="col-4-main-info d-flex justify-content-center align-items-center flex-column gap-2 mt-5">
+                        <div class="avatar information-section"></div>
+                        <div class="name information-section d-flex justify-content-center flex-column align-items-center mb-2">
+                          <h2 class="name-text information-section roboto-ff text-uppercase fw-bold mt-3" style="font-size: 20px; margin-bottom: -1px;">Jane Smith</h2>
+                          <span class="name-proff robotLight-ff text-uppercase" style="font-size: 14px;">Designer</span>
+                        </div>
+                      </div>
+                      <div class="icons-wrapper information-section d-flex justify-content-center align-items-center gap-2">
+                        <div class="icon information-section">
+                          <i class="bi bi-linkedin opacity-75"></i>
+                        </div>
+                        <div class="icon information-section">
+                          <i class="bi bi-facebook opacity-75"></i>
+                        </div>
+                        <div class="icon information-section">
+                          <i class="bi bi-twitter opacity-75"></i>
+                        </div>
+                      </div>
+                      <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                      </div>
+                    </div>
+                    <div class="col-8 p-5">
+                      <div class="col-8-main-info" style="padding-top: 25px; padding-bottom: 25px;">
+                        <h2 class="col-8-title text-uppercase robotoCondensed-ff fw-bold" style="font-size: 24px;">
+                          My skills
+                        </h2>
+                        <span class="col-8-description robotoThin-ff" style="font-size: 14px; opacity: 0.5;">
+                          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.nsectetur adipisicing elit, sed do eiusmod tempor.
+                        </span>
+                      </div>
+                      <div class="col-8-skills-wrapper">
+                        <div class="progress-row-col-8 d-flex">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold text-start d-flex align-items-center" style="font-size: 14px;">PHOTOSHOP</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            88%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">ILLUSTRATOR</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 92%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            92%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">SKETCH</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            90%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">AFTER EFFECTS</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 98%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            98%
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="carousel-item">
+                  <div class="carousel-wrapper-skills w-100 d-flex justify-content-center gap-3">
+                    <div class="col-4 position-relative d-flex justify-content-start align-items-center flex-column align-items-center">
+                      <div class="col-4-main-info d-flex justify-content-center align-items-center flex-column gap-2 mt-5">
+                        <div class="avatar information-section bg-primary"></div>
+                        <div class="name information-section d-flex justify-content-center flex-column align-items-center mb-2">
+                          <h2 class="name-text information-section roboto-ff text-uppercase fw-bold mt-3" style="font-size: 20px; margin-bottom: -1px;">Joe Thunder</h2>
+                          <span class="name-proff robotLight-ff text-uppercase" style="font-size: 14px;">
+                            Front-end developer
+                          </span>
+                        </div>
+                      </div>
+                      <div class="icons-wrapper information-section d-flex justify-content-center align-items-center gap-2">
+                        <div class="icon information-section">
+                          <i class="bi bi-linkedin opacity-75"></i>
+                        </div>
+                        <div class="icon information-section">
+                          <i class="bi bi-facebook opacity-75"></i>
+                        </div>
+                        <div class="icon information-section">
+                          <i class="bi bi-twitter opacity-75"></i>
+                        </div>
+                      </div>
+                      <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" class="active" aria-current="true"  aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                      </div>
+                    </div>
+                    <div class="col-8 p-5">
+                      <div class="col-8-main-info" style="padding-top: 25px; padding-bottom: 25px;">
+                        <h2 class="col-8-title text-uppercase robotoCondensed-ff fw-bold" style="font-size: 24px;">
+                          My skills
+                        </h2>
+                        <span class="col-8-description robotoThin-ff" style="font-size: 14px; opacity: 0.5;">
+                          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.nsectetur adipisicing elit, sed do eiusmod tempor.
+                        </span>
+                      </div>
+                      <div class="col-8-skills-wrapper">
+                        <div class="progress-row-col-8 d-flex">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold text-start d-flex align-items-center" style="font-size: 14px;">PHOTOSHOP</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            88%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">ILLUSTRATOR</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 92%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            92%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">SKETCH</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            90%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">AFTER EFFECTS</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 98%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            98%
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="carousel-item">
+                  <div class="carousel-wrapper-skills w-100 d-flex justify-content-center gap-3">
+                    <div class="col-4 position-relative d-flex justify-content-start align-items-center flex-column align-items-center">
+                      <div class="col-4-main-info d-flex justify-content-center align-items-center flex-column gap-2 mt-5">
+                        <div class="avatar information-section bg-success"></div>
+                        <div class="name information-section d-flex justify-content-center flex-column align-items-center mb-2">
+                          <h2 class="name-text information-section roboto-ff text-uppercase fw-bold mt-3" style="font-size: 20px; margin-bottom: -1px;">Hellen Youth</h2>
+                          <span class="name-proff robotLight-ff text-uppercase" style="font-size: 14px;">Front-end developer</span>
+                        </div>
+                      </div>
+                      <div class="icons-wrapper information-section d-flex justify-content-center align-items-center gap-2">
+                        <div class="icon information-section">
+                          <i class="bi bi-linkedin opacity-75"></i>
+                        </div>
+                        <div class="icon information-section">
+                          <i class="bi bi-facebook opacity-75"></i>
+                        </div>
+                        <div class="icon information-section">
+                          <i class="bi bi-twitter opacity-75"></i>
+                        </div>
+                      </div>
+                      <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" class="active" aria-current="true" aria-label="Slide 3"></button>
+                      </div>
+                    </div>
+                    <div class="col-8 p-5">
+                      <div class="col-8-main-info" style="padding-top: 25px; padding-bottom: 25px;">
+                        <h2 class="col-8-title text-uppercase robotoCondensed-ff fw-bold" style="font-size: 24px;">
+                          My skills
+                        </h2>
+                        <span class="col-8-description robotoThin-ff" style="font-size: 14px; opacity: 0.5;">
+                          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna.nsectetur adipisicing elit, sed do eiusmod tempor.
+                        </span>
+                      </div>
+                      <div class="col-8-skills-wrapper">
+                        <div class="progress-row-col-8 d-flex">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold text-start d-flex align-items-center" style="font-size: 14px;">PHOTOSHOP</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 100%;" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            100%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">ILLUSTRATOR</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 88%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            88%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">SKETCH</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 90%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            90%
+                          </div>
+                        </div>
+
+                        <div class="progress-row-col-8 d-flex justify-content-center align-items-center">
+                          <div class="title-progress-row">
+                            <h3 class="title-text-progress-row roboto-ff text-uppercase fw-bold" style="font-size: 14px;">AFTER EFFECTS</h3>
+                          </div>
+                          <div class="progress-bar-progress-row w-100">
+                            <div class="progress" style="height: 8px;">
+                              <div class="progress-bar" role="progressbar" style="width: 98%;" aria-valuenow="88" aria-valuemin="0" aria-valuemax="100"></div>
+                            </div>
+                          </div>
+                          <div class="precent-progress-row robotLight-ff" style="font-size: 14px;">
+                            98%
+                          </div>
+                        </div>
+
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="features-section pt-5 pb-5" id="features-section">
+          <div class="container">
+
+            <div class="section-title features-section description-ff d-flex justify-content-center align-items-center">
+              <h2>SOME FEATURES</h2>
+            </div>
+
+            <div class="card-wrapper-feature-section d-flex justify-content-around align-items-center gap-5 mt-5">
+
+              <div class="card-features-section d-flex flex-column align-items-center justify-content-center">
+                <div class="card-feature-img mb-3">
+                  <img src="./images/pc-icon.png" alt="PC Image">
+                </div>
+                <div class="card-features-title">
+                  <h3 class="card-features-title-text description-ff">Shortcodes</h3>
+                </div>
+                <div class="card-features-number description-ff">
+                  46
+                </div>
+              </div>
+
+              <div class="card-features-section d-flex flex-column align-items-center justify-content-center">
+                <div class="card-feature-img mb-3">
+                  <img src="./images/gear-icon.png" alt="Gear Image">
+                </div>
+                <div class="card-features-title">
+                  <h3 class="card-features-title-text description-ff">Integrated Plugins</h3>
+                </div>
+                <div class="card-features-number description-ff">
+                  128
+                </div>
+              </div>
+
+              <div class="card-features-section d-flex flex-column align-items-center justify-content-center">
+                <div class="card-feature-img mb-3">
+                  <img src="./images/suitecase-icon.png" alt="Suitcase Image">
+                </div>
+                <div class="card-features-title">
+                  <h3 class="card-features-title-text description-ff">Creative Products</h3>
+                </div>
+                <div class="card-features-number description-ff">
+                  450
+                </div>
+              </div>
+
+              <div class="card-features-section d-flex flex-column align-items-center justify-content-center">
+                <div class="card-feature-img mb-3">
+                  <img src="./images/medal-icon.png" alt="Medal Image">
+                </div>
+                <div class="card-features-title">
+                  <h3 class="card-features-title-text description-ff">Clients Worldwide</h3>
+                </div>
+                <div class="card-features-number description-ff">
+                  100+
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section class="blogPosts-section pt-5 pb-5" id="blogPosts-section">
+          <div class="container">
+            <div class="section-title blogPosts-section main-ff d-flex justify-content-center align-items-center mb-2">
+              <h2>BLOG POSTS</h2>
+            </div>
+            <div class="section-description blogPosts-section description-ff d-flex justify-content-center align-items-center text-center">
+              <div class="section-description-wrapper w-50">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+              </div>
+            </div>
+            <div class="card-wrapper-blogPosts-section position-relative d-flex justify-content-around align-items-center mt-5">
+
+              <div class="card-blogPosts-section position-relative">
+                <div class="card-img-blogPosts-section">
+                  <img src="./images/photo(1).jpg" alt="Photo of Nature 1">
+                  <div class="card-hover-icons-wrapper d-flex justify-content-center align-items-center gap-4">
+                    <div class="card-hover-icon">
+                      <i class="bi bi-link-45deg"></i>
+                    </div>
+                    <div class="card-hover-icon">
+                      <i class="bi bi-eye"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-content p-4">
+                  <div class="card-title-blogPosts-section description-ff">
+                    <h3>Creat Creative & Clean</h3>
+                  </div>
+                  <div class="card-description-blogPosts-section w-75">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </div>
+                  <div class="card-footer-blogPosts-section d-flex justify-content-between align-items-center mt-3">
+                    <div class="card-date-blogPosts-section d-flex align-items-center gap-2">
+                      <div class="card-date-icon-wrapper">
+                        <img src="./images/clock-icon.png" alt="Clock Icon">
+                      </div>
+                      <div class="card-date-text">25 Jan 2015</div>
+                    </div>
+                    <div class="card-reactions-blogPosts-section d-flex justify-content-center align-items-center gap-2">
+                      <div class="card-likes d-flex align-items-center gap-2">
+                        <div class="card-likes-wrapper">
+                          <img src="./images/like-icon.png" alt="Like Icon">
+                        </div>
+                        <div class="card-likes-number">25</div>
+                      </div>
+                      <div class="card-comments d-flex align-items-center gap-2">
+                        <div class="card-comments-wrapper">
+                          <img src="./images/comments-icon.png" alt="Comments Icon">
+                        </div>
+                        <div class="card-comment-number">11</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="card-blogPosts-section position-relative">
+                <div class="card-img-blogPosts-section">
+                  <img src="./images/photo(4).jpg" alt="Photo of Nature 2">
+                  <div class="card-hover-icons-wrapper d-flex justify-content-center align-items-center gap-4">
+                    <div class="card-hover-icon">
+                      <i class="bi bi-link-45deg"></i>
+                    </div>
+                    <div class="card-hover-icon">
+                      <i class="bi bi-eye"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-content p-4">
+                  <div class="card-title-blogPosts-section description-ff">
+                    <h3>Make A Sleek Break</h3>
+                  </div>
+                  <div class="card-description-blogPosts-section w-75">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </div>
+                  <div class="card-footer-blogPosts-section d-flex justify-content-between align-items-center mt-3">
+                    <div class="card-date-blogPosts-section d-flex align-items-center gap-2">
+                      <div class="card-date-icon-wrapper">
+                        <img src="./images/clock-icon.png" alt="Clock Icon">
+                      </div>
+                      <div class="card-date-text">25 Jan 2015</div>
+                    </div>
+                    <div class="card-reactions-blogPosts-section d-flex justify-content-center align-items-center gap-2">
+                      <div class="card-likes d-flex align-items-center gap-2">
+                        <div class="card-likes-wrapper">
+                          <img src="./images/like-icon.png" alt="Like Icon">
+                        </div>
+                        <div class="card-likes-number">25</div>
+                      </div>
+                      <div class="card-comments d-flex align-items-center gap-2">
+                        <div class="card-comments-wrapper">
+                          <img src="./images/comments-icon.png" alt="Comments Icon">
+                        </div>
+                        <div class="card-comment-number">11</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="card-blogPosts-section position-relative">
+                <div class="card-img-blogPosts-section">
+                  <img src="./images/photo(6).jpg" alt="Photo of Nature 3">
+                  <div class="card-hover-icons-wrapper d-flex justify-content-center align-items-center gap-4">
+                    <div class="card-hover-icon">
+                      <i class="bi bi-link-45deg"></i>
+                    </div>
+                    <div class="card-hover-icon">
+                      <i class="bi bi-eye"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="card-content p-4">
+                  <div class="card-title-blogPosts-section description-ff">
+                    <h3>Creative Manipulations</h3>
+                  </div>
+                  <div class="card-description-blogPosts-section w-75">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </div>
+                  <div class="card-footer-blogPosts-section d-flex justify-content-between align-items-center mt-3">
+                    <div class="card-date-blogPosts-section d-flex align-items-center gap-2">
+                      <div class="card-date-icon-wrapper">
+                        <img src="./images/clock-icon.png" alt="Clock Icon">
+                      </div>
+                      <div class="card-date-text">25 Jan 2015</div>
+                    </div>
+                    <div class="card-reactions-blogPosts-section d-flex justify-content-center align-items-center gap-2">
+                      <div class="card-likes d-flex align-items-center gap-2">
+                        <div class="card-likes-wrapper">
+                          <img src="./images/like-icon.png" alt="Like Icon">
+                        </div>
+                        <div class="card-likes-number">25</div>
+                      </div>
+                      <div class="card-comments d-flex align-items-center gap-2">
+                        <div class="card-comments-wrapper">
+                          <img src="./images/comments-icon.png" alt="Comments Icon">
+                        </div>
+                        <div class="card-comment-number">11</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+        <section class="choosePlan-section pt-5 pb-5" id="choosePlan-section">
+          <div class="container">
+            <div class="section-title choosePlan-section d-flex justify-content-center align-items-center">
+              <h2>CHOOSE PLAN</h2>
+            </div>
+            <div class="card-wrapper-choosePlan-section d-flex justify-content-center align-items-center mt-5">
+
+              <div class="card-choosePlan-section">
+                <div class="card-choosePlan-section-header p-5 d-flex justify-content-center align-items-center flex-column">
+                  <div class="card-choosePlan-section-title">
+                    <h3>BASIC</h3>
+                  </div>
+                  <div class="card-choosePlan-section-cost">
+                    Free
+                  </div>
+                </div>
+                <div class="card-choosePlan-section-hero text-center p-5">
+                  <div class="card-choosePlan-section-hero-content d-flex flex-column align-items-center justify-content-center gap-2 mb-5">
+                    <div class="card-choosePlan-section-advantages text-center"><span>20</span> Pages</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>2</span> GB Storage</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>150</span> Members</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>2</span> Contributors</div>
+                  </div>
+                  <button class="choosePlan-section-btn text-uppercase pt-2 pb-2 pe-4 ps-4 rounded text-light">Purchase</button>
+                </div>
+              </div>
+
+              <div class="card-choosePlan-section">
+                <div class="card-choosePlan-section-header p-5 d-flex justify-content-center align-items-center flex-column">
+                  <div class="card-choosePlan-section-title">
+                    <h3>STANDART</h3>
+                  </div>
+                  <div class="card-choosePlan-section-cost">
+                    $24.00
+                  </div>
+                </div>
+                <div class="card-choosePlan-section-hero text-center p-5">
+                  <div class="card-choosePlan-section-hero-content d-flex flex-column align-items-center justify-content-center gap-2 mb-5">
+                    <div class="card-choosePlan-section-advantages text-center"><span>25</span> Pages</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>10</span> GB Storage</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>300</span> Members</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>5</span> Contributors</div>
+                  </div>
+                  <button class="choosePlan-section-btn text-uppercase pt-2 pb-2 pe-4 ps-4 rounded text-light">Purchase</button>
+                </div>
+              </div>
+
+              <div class="card-choosePlan-section">
+                <div class="card-choosePlan-section-header p-5 d-flex justify-content-center align-items-center flex-column">
+                  <div class="card-choosePlan-section-title">
+                    <h3>PREMIUM</h3>
+                  </div>
+                  <div class="card-choosePlan-section-cost">
+                    $40.00
+                  </div>
+                </div>
+                <div class="card-choosePlan-section-hero text-center p-5">
+                  <div class="card-choosePlan-section-hero-content d-flex flex-column align-items-center justify-content-center gap-2 mb-5">
+                    <div class="card-choosePlan-section-advantages text-center"><span>30</span> Pages</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>20</span> GB Storage</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>500</span> Members</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>10</span> Contributors</div>
+                  </div>
+                  <button class="choosePlan-section-btn text-uppercase pt-2 pb-2 pe-4 ps-4 rounded text-light">Purchase</button>
+                </div>
+              </div>
+
+              <div class="card-choosePlan-section">
+                <div class="card-choosePlan-section-header p-5 d-flex justify-content-center align-items-center flex-column">
+                  <div class="card-choosePlan-section-title">
+                    <h3>PROFESSIONAL</h3>
+                  </div>
+                  <div class="card-choosePlan-section-cost">
+                    $75.00
+                  </div>
+                </div>
+                <div class="card-choosePlan-section-hero text-center p-5">
+                  <div class="card-choosePlan-section-hero-content d-flex flex-column align-items-center justify-content-center gap-2 mb-5">
+                    <div class="card-choosePlan-section-advantages text-center"><span>40</span> Pages</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>40</span> GB Storage</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>1000</span> Members</div>
+                    <div class="card-choosePlan-section-advantages text-center"><span>20</span> Contributors</div>
+                  </div>
+                  <button class="choosePlan-section-btn text-uppercase pt-2 pb-2 pe-4 ps-4 rounded text-light">Purchase</button>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <section class="form-section pt-5 pb-5" id="form-section">
+          <div class="container">
+            <div class="header-form-section d-flex justify-content-center align-items-center flex-column">
+              <div class="section-title form-section bigNoodle-ff position-relative flex-column">
+                <h2>Get in Touch</h2>
+              </div>
+              <div class="section-description form-section w-50 text-center robotoThin-ff">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod tempor incididunt ut <br> labore et dolore magna aliqua. Ut enim ad minim veniam.
+              </div>
+            </div>
+            <div class="form-wrapper">
+              <form class="form form-section d-flex flex-column">
+                <div class="form-inputs-wrapper form-section">
+                  <div class="main-info-wrapper form-section d-flex justify-content-between align-items-center gap-3">
+                    <div class="name-wrapper d-flex flex-column justify-content-start gap-3 flex-grow-1">
+                      <label for="name-input" class="name-input-label text-uppercase roboto-ff fw-bold">Name<span>*</span></label>
+                      <input type="text" id="name-input" class="name-input">
+                    </div>
+
+                    <div class="email-wrapper d-flex flex-column justify-content-start gap-3 flex-grow-1">
+                      <label for="email-input" class="email-input-label text-uppercase roboto-ff fw-bold">Mail<span>*</span></label>
+                      <input type="email" id="email-input" class="email-input">
+                    </div>
+                  </div>
+
+                  <div class="message-wrapper form-section d-flex flex-column justify-content-center align-items-start gap-2">
+                    <label for="massage-input" class="message-input-label text-uppercase roboto-ff fw-bold">Message<span>*</span></label>
+                    <textarea name="massage-input" id="massage-input" class="message-input w-100"></textarea>
+                  </div>
+                </div>
+
+                <div class="send-message-wrapper form-section d-flex justify-content-center align-items-center">
+                  <button class="send-message-btn form-section roboto-ff text-uppercase pt-3 pb-3 ps-5 pe-5 border-0 text-light fw-bold">
+                    send message
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </section>
+        <section class="location-section w-100 h-100 pt-5 pb-3" id="locate-on-map-section">
+          <div class="section-title location-section d-flex justify-content-center align-items-center">
+            <h2 class="location-section-title text-uppercase text-light robotoCondensed-ff fw-bold">locate on map <span class="icon location-section"><i class="bi bi-chevron-down"></i></span></h2>
+          </div>
+          <div class="map-wrapper">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d11417.060285707292!2d34.58912357975445!3d48.519977626089975!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2s!5e0!3m2!1sru!2sua!4v1760539967882!5m2!1sru!2sua" width="100%" height="600" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </section>
+      </main>
+      <footer class="footer p-5" id="footer">
+        <div class="footer-content">
+          <div class="footer-img-wrapper d-flex justify-content-center align-items-center">
+            <img src="./images/footer-icon.png" alt="Rocket Image">
+          </div>
+          <div class="footer-title text-uppercase d-flex justify-content-center align-items-center mt-2">
+            <h2 class="footer-title-text bigNoodle-ff">boostfolia</h2>
+          </div>
+          <div class="footer-description text-uppercase d-flex justify-content-center align-items-center robotoCondensed-ff">
+            made with love by creativeproduct
+          </div>
+          <div class="footer-icons-wrapper d-flex justify-content-center align-items-center gap-3 mt-2">
+            <div class="footer-icon">
+              <i class="bi bi-linkedin opacity-75"></i>
+            </div>
+            <div class="footer-icon">
+              <i class="bi bi-facebook opacity-75"></i>
+            </div>
+            <div class="footer-icon">
+              <i class="bi bi-twitter opacity-75"></i>
+            </div>
+          </div>
+        </div>
+      </footer>
+    <script src="./bootstrap/bootstrap.bundle.js"></script>
+    <script src="./scipt/script.js"></script>
+  </body>
+</html>

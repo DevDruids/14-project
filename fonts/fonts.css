@@ -1,0 +1,59 @@
+@font-face {
+    font-family: 'vag';
+    src: url('../fonts/vag_rounded_light-webfont.eot');
+    src: url('../fonts/vag_rounded_light-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/vag_rounded_light-webfont.woff2') format('woff2'),
+        url('../fonts/vag_rounded_light-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'RobotCondensed';
+    src: url('../fonts/robotocondensed-variablefont_wght-webfont.eot');
+    src: url('../fonts/robotocondensed-variablefont_wght-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/robotocondensed-variablefont_wght-webfont.woff2') format('woff2'),
+        url('../fonts/robotocondensed-variablefont_wght-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'RobotoThin';
+    src: url('../fonts/roboto-thin-webfont.eot');
+    src: url('../fonts/roboto-thin-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/roboto-thin-webfont.woff2') format('woff2'),
+        url('../fonts/roboto-thin-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'RobotoLight';
+    src: url('../fonts/roboto-light-webfont.eot');
+    src: url('../fonts/roboto-light-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/roboto-light-webfont.woff2') format('woff2'),
+        url('../fonts/roboto-light-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'RobotoRegular';
+    src: url('../fonts/roboto-variablefont_wdthwght-webfont.eot');
+    src: url('../fonts/roboto-variablefont_wdthwght-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/roboto-variablefont_wdthwght-webfont.woff2') format('woff2'),
+        url('../fonts/roboto-variablefont_wdthwght-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'BigNoodle Titling';
+    src: url('../fonts/big_noodle_titling_cyr_1-webfont.eot');
+    src: url('../fonts/big_noodle_titling_cyr_1-webfont.eot?#iefix') format('embedded-opentype'),
+        url('../fonts/big_noodle_titling_cyr_1-webfont.woff2') format('woff2'),
+        url('../fonts/big_noodle_titling_cyr_1-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
